@@ -2,7 +2,7 @@ As some of you might have heard, Chet Ramey the maintainer of GNU Bash [announce
 
 ![Bash Sticker](http://www.justindorfman.com/public/images/bash-sticker-1.jpg)
 
-We decided to print some stickers and hand them out at conferences but not everyone goes to conferences so that wouldn't be fair.  Since we are not in the sticker business, we decided it would be cool to give some stickers away online.  Yes, there is a catch but a _good_ one.  Here is how you get **1** Bash sticker:
+We decided to print some stickers and hand them out at conferences but not everyone goes to conferences so that wouldn't be fair.  Since we are not in the sticker business, we thought it would be cool to give some stickers away online.  Yes, there is a catch but a _good_ one.  Here is how you get **1** Bash sticker:
 
 1. Make a donation of any amount to the FSF: https://my.fsf.org/donate/
 1. Print out Receipt with the **Transaction #**
@@ -19,7 +19,7 @@ Los Angeles, CA 90068
 
 Sorry if this seems "old school" but as I said, we are not in the sticker business.  We just want to help the [FSF raise some funds](https://my.fsf.org/donate/).
 
-If you have any questions email me: _jdorfman at maxcdn .com_
+If you have any questions email: _jdorfman at maxcdn .com_
 
 **This offer ends January 31st 2016**
 
