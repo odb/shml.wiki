@@ -15,3 +15,9 @@ c/o MaxCDN
 Suite 330
 Los Angeles, CA 90068
 ```
+
+Sorry if this seems "old school" but as I said, we are not in the sticker business.  We just want to help the FSF raise some funds.
+
+If you have any questions email me jdorfman at maxcdn .com
+
+This offer ends January 31st 2016
