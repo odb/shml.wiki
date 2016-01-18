@@ -1,6 +1,6 @@
 As some of you might have heard, Chet Ramey the maintainer of GNU Bash [announced](https://lists.gnu.org/archive/html/bug-bash/2015-12/msg00116.html) that the project was having a [vote on a new logo](https://hacklog.mu/vote-for-your-favorite-bash-logo/).  After **30,000** votes a winner was chosen:
 
-![Bash Sticker](http://www.justindorfman.com/public/images/bash-sticker-1.jpg)
+![Bash Sticker](http://www.justindorfman.com/public/images/bash-sticker-3.jpg)
 
 We decided to print some stickers and hand them out at conferences but not everyone goes to conferences so that wouldn't be fair.  Since we are not in the sticker business, we thought it would be cool to give some stickers away online.  Yes, there is a catch but a _good_ one.  Here is how you get **1** Bash sticker:
 
@@ -23,6 +23,6 @@ If you have any questions email: _jdorfman at maxcdn .com_
 
 **This offer ends January 31st 2016**
 
-This could be your laptop:
+This could be your notebook:
 
-![Sticker 2](http://www.justindorfman.com/public/images/bash-sticker-2.jpg)
+![Sticker 2](http://www.justindorfman.com/public/images/bash-sticker-4.jpg)
